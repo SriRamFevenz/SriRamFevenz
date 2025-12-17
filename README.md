@@ -1,36 +1,68 @@
-# Hi there, I'm Sriram! 👋
+# Learning & Experimentation Archive
 
-Welcome to my GitHub profile! I'm currently learning Python and PHP, and I enjoy working on fun projects and solving interesting coding challenges.
+This GitHub account contains **older projects, experiments, and learning work** created while building fundamentals in programming and cybersecurity.
 
-## About Me
-- 🎓 I’m currently learning CyberSecurity and Python.
-- 🌱 I love exploring new technologies and improving my coding skills.
-- 🎉 I enjoy parties and find them fun!
-- 💡 I like to work on projects that challenge me and help me grow as a developer.
+Most repositories here represent:
+- Early-stage learning
+- Proof-of-concept scripts
+- Practice labs and experiments
+- Unfinished or exploratory work
 
-## Technologies & Tools
-- **Languages:** Python, PHP, HTML, CSS, JavaScript
-- **Tools:** Git, VS Code, PyCharm, XAMPP, Kali Linux
-
-## Current Focus
-- 📚 Learning Linux in depth as part of my coursework.
-- 🔍 Exploring Python for building dynamic projects.
-
-## Projects
-Here are a few projects I’m working on:
-- 🔢 **Move Zeros to End** - A Python function that moves zeros in an array to the end.
-- 🌐 **Simple Website** - A cyber-themed website using dark mode and modern design principles.
-- 🚀 **More to come** - Stay tuned for more exciting projects!
-
-## Let's Connect
-- 💬 Feel free to reach out if you have any questions or just want to chat about programming!
-- 📧 Email: [---](mailto:your-email@example.com)
-- 🐦 Twitter: [@your-twitter-handle](https://twitter.com/your-twitter-handle)
-- 💼 LinkedIn: [Sriram Sriram](https://linkedin.com/in/sriram-sriram) 
-
-## Fun Fact
-I believe that coding is a lot like partying—it's challenging, but if you enjoy the process, it becomes a lot of fun!
+These repositories are **not actively maintained** and **not intended as a professional portfolio**.
 
 ---
 
-Thanks for visiting my profile, and happy coding! 😊
+## Main GitHub Account
+
+My **current and actively maintained work** lives on my main GitHub account:
+
+👉 https://github.com/heyshreee
+
+That account contains:
+- Polished projects
+- Better documentation
+- Ongoing development
+- Tools built with real-world use in mind
+
+---
+
+## Flagship Project (Main Account)
+
+One of the most viewed and actively developed projects on my main account:
+
+### 🔍 HTTP Header Analyzer (Python)
+Repository:  
+👉 https://github.com/heyshreee/http-header-analyser-using-python
+
+**What it does:**
+- Scans HTTP response headers
+- Identifies missing or weak security headers
+- Highlights potential security misconfigurations
+- Provides actionable analysis for learning and testing
+
+This project reflects my **current skill level and focus**.
+
+---
+
+## Purpose of This Account
+
+This account exists to:
+- Preserve learning history
+- Document experimentation and mistakes
+- Maintain a record of progress over time
+
+It is intentionally kept separate from my main profile.
+
+---
+
+## Important Note
+
+If you are reviewing my work for **current skills or professional evaluation**, please refer to my main account:
+
+👉 https://github.com/heyshreee
+
+---
+
+## License
+
+Unless otherwise specified, repositories in this account are shared for **educational purposes only**.
