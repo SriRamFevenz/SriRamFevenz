@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://github.com/SriRamFevenz/SriRamFevenz/blob/main/dg.gif">
+  <img src="https://github.com/SriRamFevenz/SriRamFevenz/blob/main/dg.gif" alt="PersonPixelated GIF" style="width:auto; height:auto"/>
+</a>
+
 # SRIRAM (`@SriRamFevenz`)
 **Cybersecurity R&D • Automation • Experiments**
 
